@@ -1,0 +1,6 @@
+{
+  "name": "Néolia",
+  "description": "Application de discussion et de roleplay avec des personnages IA dotée d'une mémoire permanente locale, 100% gratuite et sans limites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
